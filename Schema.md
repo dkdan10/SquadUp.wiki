@@ -13,6 +13,7 @@
 | update_at       | datetime  | not null                  |
 
 * Maybe location?
+* Maybe separate table for sessions tokens to allow multiple logins. 
 
 ## Groups
 
