@@ -12,7 +12,7 @@
 | created_at      | datetime  | not null                  |
 | update_at       | datetime  | not null                  |
 
-# Maybe location?
+* Maybe location?
 
 ## Groups
 
