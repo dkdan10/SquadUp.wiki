@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     Groups: {
       1: {
@@ -96,4 +96,4 @@
     eventForm: ["Must fill out all the information correctly before creation"],
   },
   session: { currentUserId: 1 }
-}
+}`
