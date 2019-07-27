@@ -9,6 +9,8 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+| lat             | float     | not null                  |
+| long            | float     | not null                  |
 | created_at      | datetime  | not null                  |
 | update_at       | datetime  | not null                  |
 
@@ -23,7 +25,9 @@
 | owner_id    | integer   | not null, indexed     |
 | name        | string    | not null              |
 | description | text      | not null              |
-| location    | string    | not null              |
+| lat         | float     | not null              |
+| long        | float     | not null              |
+| private     | boolean   | not null, default: false |
 | created_at  | datetime  | not null              |
 | update_at   | datetime  | not null              |
 
@@ -42,6 +46,8 @@
 | location    | string    | not null              |
 | start_time  | datetime  | not null              |
 | end_time    | datetime  | not null              |
+| lat         | float     | not null              |
+| long        | float     | not null              |
 | created_at  | datetime  | not null              |
 | update_at   | datetime  | not null              |
 
