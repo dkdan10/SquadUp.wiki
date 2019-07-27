@@ -1,25 +1,25 @@
 * Root
  * App
-  * NavBar
-  * (main component goes here)
-  * Footer
+   * NavBar
+   * (main component goes here)
+   * Footer
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /
- * Splash
+  * Splash
 * /login
- * SessionForm
+  * SessionForm
 * /signup
- * SessionForm
+  * SessionForm
 * /groups?search
- * GroupIndex
- * GroupIndexItem
+  * GroupIndex
+  * GroupIndexItem
 * /users/:userId
   * ProfileComponent
   * GroupIndex
   * GroupIndexItem
 * /groups/new
- * GroupForm
+  * GroupForm
 * /groups/:groupId
   * GroupShow
 * /groups/:groupId/edit
