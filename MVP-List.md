@@ -32,6 +32,7 @@
 
 ## 8. Calendar (for all groups in search results)
 * List of events that are coming up in order of event time
+* Click event to bring to event show page
 
 ## 9. Messaging
 * Allow messaging for people within a group
