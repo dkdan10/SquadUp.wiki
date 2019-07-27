@@ -13,6 +13,7 @@
 * Users can create groups
 * Group Owner/admins can edit group
 * Group Owner/admins can post events
+* Users can see, and chat with, other members of a group
 
 ## 4. Events and RSVPs
 * Group Owner/admins can create events in their group
