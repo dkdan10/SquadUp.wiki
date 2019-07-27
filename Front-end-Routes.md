@@ -4,6 +4,7 @@
     * (main component goes here)
     * Footer
 
+Routes to render inside NavBar and Footer
 * /
   * Splash
 * /login
