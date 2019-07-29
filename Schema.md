@@ -10,7 +10,7 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | lat             | float     | not null                  |
-| long            | float     | not null                  |
+| lng             | float     | not null                  |
 | created_at      | datetime  | not null                  |
 | update_at       | datetime  | not null                  |
 
@@ -26,7 +26,7 @@
 | name        | string    | not null              |
 | description | text      | not null              |
 | lat         | float     | not null              |
-| long        | float     | not null              |
+| lng         | float     | not null              |
 | private     | boolean   | not null, default: false |
 | created_at  | datetime  | not null              |
 | update_at   | datetime  | not null              |
@@ -47,7 +47,7 @@
 | start_time  | datetime  | not null              |
 | end_time    | datetime  | not null              |
 | lat         | float     | not null              |
-| long        | float     | not null              |
+| lng         | float     | not null              |
 | created_at  | datetime  | not null              |
 | update_at   | datetime  | not null              |
 
