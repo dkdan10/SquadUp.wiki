@@ -6,21 +6,24 @@
         owner_id: 1,
         name: "Group 1,
         description: "This is a group",
-        location_id: 1
+        lat: 1,
+        lng: 23
       },
       2: {
         id: 2,
         owner_id: 1,
         name: "Group 2,
         description: "This is a group",
-        location_id: 2
+        lat: 42,
+        lng: 24
       },
       3: {
         id: 3,
         owner_id: 1,
         name: "Group 3,
         description: "This is a group"
-        location_id: 1
+        lat: 78,
+        lng: 213
       }
     },
     users: {
@@ -30,7 +33,8 @@
         email: "myemail@gmail.com",
         groups: [1, 3],
         eventRSVPS: [1,2],
-        location_id: 2
+        lat: 89,
+        lng: 98
       },
       2: {
         id: 2,
@@ -39,7 +43,8 @@
         groups: [2],
         eventRSVPS: [1],
         imgUrl: "profile_image_url",
-        location_id: 1
+        lat: 23,
+        lng: 6
       }
     },
     events: {
@@ -49,7 +54,8 @@
         group_id: 2,
         name: "Skiing Trip",
         description: "ski day!",
-        location_id: 3
+        lat: 9,
+        lng: 10
       },
       2: {
         id: 2,
@@ -57,7 +63,8 @@
         group_id: 1,
         name: "Beach Day",
         description: "beach trip!",
-        location_id: 1
+        lat: 19,
+        lng: 120
       },
       3: {
         id: 3,
@@ -65,33 +72,16 @@
         group_id: 1,
         name: "Lets Code!",
         description: "My creative medium is code!"
-        location_id: 2
+        lat: 29,
+        lng: 130
       }
     },
-    location: {
-      1: {
-        id: 1,
-        name: "Narnia"
-      },
-      2: {
-        id: 2,
-        name: "Over The Rainbow"
-      },
-      3: {
-        id: 3,
-        name: "Down the block"
-      },
-      4: {
-        id: 4,
-        name: "Mars"
-      },
-    }
   },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     groupForm: ["Must fill out all the information correctly before creation"],
     eventForm: ["Must fill out all the information correctly before creation"],
   },
